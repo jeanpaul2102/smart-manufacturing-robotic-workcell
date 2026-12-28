@@ -23,9 +23,9 @@ The proposed architecture connects four layers:
 
 ## Demonstration
 
-[Watch the robotic workcell demonstration](https://raw.githubusercontent.com/jeanpaul2102/smart-manufacturing-robotic-workcell/main/Video%20Project%201.mp4)
+[Watch the embedded video preview](https://jeanpaul2102.github.io/smart-manufacturing-robotic-workcell/)
 
-If GitHub's repository viewer does not preview the MP4, use the direct video link above to open or download the file.
+The project page provides an in-browser video player with playback controls.
 
 ## Systems engineering perspective
 

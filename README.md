@@ -38,7 +38,7 @@ This project demonstrates how a manufacturing workcell can be considered as an i
 
 ## Project context
 
-This repository is a portfolio and academic demonstration of smart manufacturing concepts. The media documents a prototype or demonstration workcell and does not represent Boeing proprietary work or a Boeing production system.
+This project was developed in the California State University, Northridge (CSUN) automation lab as an academic and portfolio demonstration of smart manufacturing concepts. The media documents the lab's prototype or demonstration workcell.
 
 ## Related writing
 
